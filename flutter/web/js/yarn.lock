@@ -1436,10 +1436,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"wasm-feature-detect@npm:^1.2.11":
-  version: 1.2.11
-  resolution: "wasm-feature-detect@npm:1.2.11"
-  checksum: e7f28f5e6ca0722ba059e200c47a944ebd7570027a3ac5600b7178ee9bf950fe5280a68b5e3b5f29930407cc1214695ca10ea36a3d995d3445f4e34db58a8505
+"wasm-feature-detect@npm:^1.5.1":
+  version: 1.5.1
+  resolution: "wasm-feature-detect@npm:1.5.1"
+  checksum: a99be305a83530271e47212ef138644c75bc65bcf2b2c094b22fe4e13b9ca1a2c00fdd8a01d663b338e189459a5e1f27d9cbd71c8adca3c71957beea51606193
   languageName: node
   linkType: hard
 
@@ -1454,7 +1454,7 @@ __metadata:
     ts-proto: ^1.101.0
     typescript: ^4.4.4
     vite: ^2.7.2
-    wasm-feature-detect: ^1.2.11
+    wasm-feature-detect: ^1.5.1
     zstddec: ^0.0.2
   languageName: unknown
   linkType: soft
