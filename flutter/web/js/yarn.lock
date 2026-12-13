@@ -1039,10 +1039,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"pcm-player@npm:^0.0.11":
-  version: 0.0.11
-  resolution: "pcm-player@npm:0.0.11"
-  checksum: 8b02471e5788f23dbc965e577656a36c77d8a92f9481ddacac2d46c52755653e61bdb7a41698cee1a29e9df0cf8d853495b3968551b025c601ac4a7bf8139d81
+"pcm-player@npm:^0.0.15":
+  version: 0.0.15
+  resolution: "pcm-player@npm:0.0.15"
+  checksum: 0997bfc288cad2822fdd3dcfdc8c93f8372d8aa4ef338bbd5585e4113356eae032742af6b0ff40462beb78aee89fc9ffb4827daef7b3da1fa1bfc1757b31e78b
   languageName: node
   linkType: hard
 
@@ -1424,7 +1424,7 @@ __metadata:
     fast-sha256: ^1.3.0
     libsodium: ^0.7.9
     libsodium-wrappers: ^0.7.11
-    pcm-player: ^0.0.11
+    pcm-player: ^0.0.15
     ts-proto: ^1.157.0
     typescript: ^4.4.4
     vite: ^2.7.2
